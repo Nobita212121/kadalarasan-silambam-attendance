@@ -1,0 +1,6 @@
+{
+  "name": "Kadalarasan Silambam Academy — Attendance Portal",
+  "description": "Long-term attendance management and student portal for Kadalarasan Silambam Sports & Martial Arts Academy, led by Master Moorthi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
